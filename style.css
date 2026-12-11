@@ -57,3 +57,56 @@ p {
     color: #aaaaaa;
     letter-spacing: 3px;
 }
+
+/* WEEKEND PROGRAMME */
+
+.weekend-programme {
+    width: 90%;
+    max-width: 500px;
+    margin: 20px auto 30px;
+    color: white;
+}
+
+.weekend-programme summary {
+    border: 1px solid #777777;
+    padding: 18px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.weekend-programme summary:hover {
+    background-color: white;
+    color: black;
+}
+
+.programme-content {
+    border: 1px solid #444444;
+    margin-top: 15px;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.programme-content h2 {
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.programme-content h3 {
+    font-size: 16px;
+    letter-spacing: 2px;
+}
+
+.programme-content p {
+    font-size: 13px;
+    letter-spacing: 1px;
+    line-height: 1.8;
+}
+
+.programme-content hr {
+    border: 0;
+    border-top: 1px solid #444444;
+    margin: 25px 0;
+}
